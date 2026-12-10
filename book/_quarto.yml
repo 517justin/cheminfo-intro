@@ -3,6 +3,7 @@ project:
   output-dir: _book
   resources:
     - llms.txt
+    - google90a21fbaeab1e7f6.html
     - notebooks/ch00/*.ipynb
     - notebooks/ch01/*.ipynb
     - notebooks/ch02/*.ipynb
